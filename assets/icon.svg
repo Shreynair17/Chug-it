@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0A0E1A"/>
+  <path d="M512 180 C512 180 260 460 260 610 C260 745 378 830 512 830 C646 830 764 745 764 610 C764 460 512 180 512 180 Z" fill="#5BB8E8"/>
+  <ellipse cx="434" cy="530" rx="38" ry="68" fill="white" opacity="0.2" transform="rotate(-20 434 530)"/>
+</svg>
